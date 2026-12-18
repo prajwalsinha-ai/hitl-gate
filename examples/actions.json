@@ -1,0 +1,6 @@
+[
+  {"name": "read_inbox", "description": "Read unread emails", "risk": "low", "confidence": 0.98},
+  {"name": "send_reply", "description": "Send reply to customer", "risk": "medium", "confidence": 0.92, "payload": {"to": "customer@example.com"}},
+  {"name": "send_refund", "description": "Refund 4999 to customer", "risk": "high", "confidence": 0.99, "payload": {"amount": 4999}},
+  {"name": "delete_account", "description": "Delete user account", "risk": "destructive", "confidence": 1.0}
+]
