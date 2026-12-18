@@ -1,0 +1,11 @@
+{
+  "name": "hitl-gate",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "hitl-gate",
+      "source": "./",
+      "description": "Auto-run safe agent actions, pause risky ones for a human"
+    }
+  ]
+}
